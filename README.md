@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there, I'm Leylani Reyes- Rivera 👋
 
-<!--
-**leylani-reyes/leylani-reyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓Computer Information Technology student at STCC!--
+💻Interested in Linux Systems, networking and system administration.
+🐧Currently building projects and learning more about Linux and Scripting.
 
-Here are some ideas to get you started:
+##Skills
+-Linux / Unix command line
+-Bash basics
+-Networking fundementals
+-C# programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Projects
+-Linux Command Cheat Sheet 
+-Python Repository 
+-C# Class Labs
+
+##Github 
+More projects and coursework can be found on my repositories.
